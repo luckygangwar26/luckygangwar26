@@ -5,6 +5,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=460&lines=B.Tech+CSE+Student;Backend+%2B+DSA+Learner;Building+Real+Projects;Open+to+SDE+Internships" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=luckygangwar26&color=2E9EF7&style=flat-square&label=Profile+Views" alt="Profile Views" />
+</p>
+
 ---
 
 ### 🧭 A Bit About Me
@@ -28,6 +32,14 @@ I'm a third-year Computer Science student who spends more time in the terminal t
 
 ---
 
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=luckygangwar26&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+---
+
 ### 📊 GitHub Activity
 
 <p align="center">
@@ -36,7 +48,7 @@ I'm a third-year Computer Science student who spends more time in the terminal t
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=luckygangwar26&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luckygangwar26&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
 </p>
 
 ---
