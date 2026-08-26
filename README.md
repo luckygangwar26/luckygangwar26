@@ -31,20 +31,12 @@ I'm a third-year Computer Science student who spends more time in the terminal t
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-github&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=your-github&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=luckygangwar26&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=luckygangwar26&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=your-github&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="Most Used Languages" />
-</p>
-
----
-
-### 🏆 Featured Repositories
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=your-github&repo=your-repo-name&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=luckygangwar26&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="Most Used Languages" />
 </p>
 
 ---
