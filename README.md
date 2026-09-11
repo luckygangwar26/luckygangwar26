@@ -1,63 +1,72 @@
-<h1 align="center">Hey, I'm Lucky Gangwar 👨‍💻</h1>
-<h3 align="center">Software Developer in the making, from India 🇮🇳</h3>
+# Skill Progress Graph — Setup & Daily Use
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=460&lines=B.Tech+CSE+Student;Backend+%2B+DSA+Learner;Building+Real+Projects;Open+to+SDE+Internships" alt="Typing SVG" />
-</p>
+A game-style XP/level bar for each skill, rendered as an SVG and embedded
+in your README. It updates automatically through GitHub Actions whenever
+you log what you learned.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luckygangwar26&color=2E9EF7&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</p>
+## 1. One-time setup
 
----
+1. Copy these into your `luckygangwar26/luckygangwar26` profile repo,
+   keeping the folder structure:
+   ```
+   data/log.json
+   data/config.json
+   scripts/generate_graph.py
+   .github/workflows/update-skills.yml
+   assets/skills-graph.svg   (already generated once, as a starting point)
+   ```
+2. Paste the block from `README-snippet.md` into your `README.md`
+   (already styled to match your tokyonight theme).
+3. Commit and push. Go to the **Actions** tab on GitHub once to confirm
+   the workflow ran (it also auto-runs whenever `data/log.json` changes).
+4. Make sure Actions has write permission: **Settings → Actions →
+   General → Workflow permissions → "Read and write permissions"**.
+   (Needed so the workflow can commit the updated graph back.)
 
-### 🧭 A Bit About Me
+## 2. Logging daily progress
 
-I'm a third-year Computer Science student who spends more time in the terminal than outside it. Right now I'm deep into **Data Structures & Algorithms** and **backend development**, working my way toward Software Developer roles at strong product/service companies. Fullstack is the near-term goal, cloud & security is where I see myself long-term.
+Open `data/log.json` and add one line per thing you learned that day:
 
-- 🎓 3rd Year, B.Tech (CSE)
-- 🛠️ Currently strengthening: Java, DSA, Backend fundamentals
-- 🎯 Actively looking for: Software Developer Internship
-- 📈 Long-term interest: Cloud Security Engineering
+```json
+{ "date": "2026-09-13", "skill": "DSA", "xp": 15, "note": "Solved 5 graph problems" }
+```
 
----
+- `skill` — must match a name in `data/config.json` → `skills` list
+  (or just add a new skill name — it'll show up automatically).
+- `xp` — how much you want that entry worth. Suggested scale:
+  - Quick revision / reading → 5 XP
+  - Solved problems / built something small → 10–15 XP
+  - Finished a project milestone / hard topic → 20–25 XP
+- Commit + push. The Action regenerates the graph within ~30 seconds.
 
-### 🧰 Tech Stack
+You can log from your phone too — just edit `log.json` directly on
+github.com and commit.
 
-| Category | Stack |
-|---|---|
-| Languages | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| Web | ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
-| Tools | ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![Git Bash](https://img.shields.io/badge/-Git_Bash-4D5A65?style=flat-square&logo=gnu-bash&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+## 3. Levels & thresholds
 
----
+Defined in `data/config.json`, fully editable:
 
-### 🏆 Trophies
+| Level        | XP needed |
+|--------------|-----------|
+| Beginner     | 0         |
+| Intermediate | 100       |
+| Advanced     | 300       |
+| Expert       | 600       |
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=luckygangwar26&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
+Change the numbers, add a level, add/remove skills — the script picks it
+up automatically, no code changes needed.
 
----
+## 4. Adding a new skill
 
-### 📊 GitHub Activity
+Just add its name to `"skills"` in `data/config.json` (or simply start
+using it as a `skill` value in `log.json` — either works, unlisted
+skills that appear in the log get picked up too).
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luckygangwar26&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=luckygangwar26&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
+## 5. Running it locally (optional)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luckygangwar26&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-</p>
-
----
-
-### 📬 Contact Me
-
-<!-- Apni details/links yahan khud add kar lena -->
-
-
----
-
-<p align="center"><i>Always learning, always shipping.</i></p>
+```bash
+pip install matplotlib
+python3 scripts/generate_graph.py
+```
+This regenerates `assets/skills-graph.svg` and `data/skills_state.json`
+without needing to push — handy for previewing before committing.
